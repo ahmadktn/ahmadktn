@@ -2,7 +2,7 @@
 
 **Full-stack engineer.** I build web systems end to end — TypeScript and Vue/Nuxt on the front, Python or Node on the back, PostgreSQL underneath — and I ship them.
 
-Katsina, Nigeria · [babangidaa584@gmail.com](mailto:babangidaa584@gmail.com) · [LinkedIn](https://linkedin.com/in/ahmad-babangida-1a801b204)
+Katsina, Nigeria · [babangidaa584@gmail.com](mailto:babangidaa584@gmail.com) · [LinkedIn](https://linkedin.com/in/ahmad-babangida-1a801b204) · [Portfolio](https://ahmadktn-portfolio.vercel.app/) 
 
 Most of my work sits in products where correctness matters more than demo polish: vendor verification, hospital records, university placements, asset tracking. I care about access control that actually holds, audit trails that survive, and interfaces that keep working when the network doesn't.
 
